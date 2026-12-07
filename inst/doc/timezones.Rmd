@@ -1,8 +1,8 @@
 ---
-title: "In the zone"
+title: "In the Zone"
 output: rmarkdown::html_vignette
 vignette: >
-  %\VignetteIndexEntry{In the zone}
+  %\VignetteIndexEntry{In the Zone}
   %\VignetteEngine{knitr::rmarkdown}
   %\VignetteEncoding{UTF-8}
 ---
@@ -11,7 +11,7 @@ vignette: >
 knitr::opts_chunk$set(
   collapse = TRUE,
   comment = "#>",
-  fig.path = "man/figures/timezones-",
+  fig.path = "man/figures",
   fig.ext = "png",
   dev = "png")
 tryCatch({
